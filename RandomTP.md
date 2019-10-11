@@ -1,5 +1,3 @@
-# RandomTP
-
 RandomTP est un plugins Bukkit / Spigot permettant aux joueurs de votre serveur de faire un TP aléatoir dans une zone définis.
 
 ### Configuration
